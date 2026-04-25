@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminal de Maldad - Root</title>
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #050505;
+            color: #00ff00;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        #login-box {
+            border: 1px solid #00ff00;
+            padding: 40px;
+            background-color: #000;
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+            text-align: center;
+        }
+
+        #repositorio {
+            display: none;
+            width: 80%;
+            max-width: 800px;
+            background-color: #000;
+            border: 1px solid #00ff00;
+            padding: 20px;
+            height: 70vh;
+            overflow-y: auto;
+            box-shadow: 0 0 30px rgba(0, 255, 0, 0.2);
+        }
+
+        .header-terminal {
+            border-bottom: 1px solid #00ff00;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .carpeta {
+            padding: 10px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            transition: 0.2s;
+        }
+
+        .carpeta:hover {
+            background-color: rgba(0, 255, 0, 0.1);
+            color: #fff;
+        }
+
+        .icono {
+            margin-right: 15px;
+            font-size: 20px;
+        }
+
+        input {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid #00ff00;
+            color: #00ff00;
+            padding: 5px;
+            font-family: monospace;
+            font-size: 18px;
+            margin: 10px;
+            outline: none;
+        }
+
+        button {
+            background-color: #00ff00;
+            color: #000;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: bold;
+            font-family: monospace;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: #00cc00;
+        }
+
+        .prompt { color: #888; }
+    </style>
+</head>
+<body>
+
+    <div id="login-box">
+        <h2 style="letter-spacing: 5px;">SISTEMA RESTRINGIDO</h2>
+        <p class="prompt">root@maldad:~$ login</p>
+        <input type="text" id="usuario" placeholder="usuario" autocomplete="off"><br>
+        <input type="password" id="pass" placeholder="contraseña"><br>
+        <button onclick="validar()">CONECTAR</button>
+        <p id="error" style="color: red; display: none; margin-top: 15px;">[!] ERROR DE AUTENTICACIÓN</p>
+    </div>
+
+    <div id="repositorio">
+        <div class="header-terminal">
+            REPOSITORIO DE MALDADES v4.0.2 - USUARIO: ROOT<br>
+            Directorio: /home/root/maldades/
+        </div>
+
+        <div class="carpeta" onclick="alert('Accediendo a: Virus de un solo clic...')">
+            <span class="icono">📁</span> [DIR] virus_destructores_2026
+        </div>
+        <div class="carpeta" onclick="alert('Abriendo: Plan de dominación mundial.pdf')">
+            <span class="icono">📄</span> [FILE] planes_dominacion_mundial.txt
+        </div>
+        <div class="carpeta" onclick="alert('Cargando: Scripts de RickRoll automáticos...')">
+            <span class="icono">📁</span> [DIR] bromas_pesadas_python
+        </div>
+        <div class="carpeta" onclick="alert('Acceso Denegado: Nivel de maldad insuficiente')">
+            <span class="icono">📁</span> [DIR] secretos_del_gobierno_PROHIBIDO
+        </div>
+        <div class="carpeta" onclick="alert('Abriendo lista de víctimas...')">
+            <span class="icono">📄</span> [FILE] lista_de_personas_que_no_saludan.db
+        </div>
+        <div class="carpeta" onclick="alert('Descargando memes de gatitos malignos...')">
+            <span class="icono">📁</span> [DIR] gatitos_que_planean_el_fin_del_mundo
+        </div>
+
+        <button onclick="location.reload()" style="margin-top: 30px; background-color: #330000; color: #ff0000; border: 1px solid #ff0000;">DESCONECTAR SISTEMA</button>
+    </div>
+
+    <script>
+        function validar() {
+            const u = document.getElementById('usuario').value;
+            const p = document.getElementById('pass').value;
+            
+            // Credenciales: maldad / 666
+            if(u === "maldad" && p === "666") {
+                document.getElementById('login-box').style.display = 'none';
+                document.getElementById('repositorio').style.display = 'block';
+            } else {
+                document.getElementById('error').style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>
