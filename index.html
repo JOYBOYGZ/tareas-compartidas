@@ -109,23 +109,20 @@
             Directorio: /home/root/maldades/
         </div>
 
-        <div class="carpeta" onclick="alert('Accediendo a: Virus de un solo clic...')">
-            <span class="icono">📁</span> [DIR] virus_destructores_2026
+        <div class="carpeta" onclick="bromaRickRoll()">
+            <span class="icono">📁</span> [DIR] fotos_privadas_prohibidas
         </div>
-        <div class="carpeta" onclick="alert('Abriendo: Plan de dominación mundial.pdf')">
-            <span class="icono">📄</span> [FILE] planes_dominacion_mundial.txt
+        <div class="carpeta" onclick="bromaSusto()">
+            <span class="icono">📄</span> [FILE] examen_resuelto_final.pdf
         </div>
-        <div class="carpeta" onclick="alert('Cargando: Scripts de RickRoll automáticos...')">
-            <span class="icono">📁</span> [DIR] bromas_pesadas_python
+        <div class="carpeta" onclick="bromaAlerta()">
+            <span class="icono">📁</span> [DIR] hack_monedas_gratis_juego
         </div>
-        <div class="carpeta" onclick="alert('Acceso Denegado: Nivel de maldad insuficiente')">
-            <span class="icono">📁</span> [DIR] secretos_del_gobierno_PROHIBIDO
+        <div class="carpeta" onclick="bromaDescarga()">
+            <span class="icono">📄</span> [FILE] base_de_datos_contraseñas.txt
         </div>
-        <div class="carpeta" onclick="alert('Abriendo lista de víctimas...')">
-            <span class="icono">📄</span> [FILE] lista_de_personas_que_no_saludan.db
-        </div>
-        <div class="carpeta" onclick="alert('Descargando memes de gatitos malignos...')">
-            <span class="icono">📁</span> [DIR] gatitos_que_planean_el_fin_del_mundo
+        <div class="carpeta" onclick="alert('ERROR: Acceso solo permitido desde la Deep Web.')">
+            <span class="icono">📁</span> [DIR] secretos_gobierno_confidencial
         </div>
 
         <button onclick="location.reload()" style="margin-top: 30px; background-color: #330000; color: #ff0000; border: 1px solid #ff0000;">DESCONECTAR SISTEMA</button>
@@ -135,14 +132,38 @@
         function validar() {
             const u = document.getElementById('usuario').value;
             const p = document.getElementById('pass').value;
-            
-            // Credenciales: maldad / 666
             if(u === "maldad" && p === "666") {
                 document.getElementById('login-box').style.display = 'none';
                 document.getElementById('repositorio').style.display = 'block';
             } else {
                 document.getElementById('error').style.display = 'block';
             }
+        }
+
+        // FUNCIONES DE LAS BROMAS
+        function bromaRickRoll() {
+            alert("Iniciando descarga de archivos privados...");
+            window.location.href = "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
+        }
+
+        function bromaSusto() {
+            document.body.style.backgroundColor = "white"; // Destello blanco
+            setTimeout(() => {
+                document.body.style.backgroundColor = "#050505";
+                alert("¡ERROR CRÍTICO! Se ha detectado un intento de hackeo. Tu dirección IP ha sido enviada a las autoridades.");
+            }, 100);
+        }
+
+        function bromaAlerta() {
+            alert("Accediendo a la cámara frontal...");
+            alert("Captura de rostro realizada.");
+            alert("Subiendo a la base de datos de criminales...");
+            alert("Es broma, pero esa cara no tiene precio.");
+        }
+
+        function bromaDescarga() {
+            alert("Descargando troyano... 1%... 50%... 99%...");
+            alert("Descarga fallida: El disco duro ya está demasiado lleno de memes.");
         }
     </script>
 </body>
